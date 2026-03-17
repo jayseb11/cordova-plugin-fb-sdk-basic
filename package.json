@@ -1,0 +1,24 @@
+{
+  "name": "cordova-plugin-facebook-sdk",
+  "version": "1.0.0",
+  "description": "Cordova plugin for Facebook SDK - Login, Events, and IDFA Tracking",
+  "cordova": {
+    "id": "cordova-plugin-facebook-sdk",
+    "platforms": [
+      "android",
+      "ios"
+    ]
+  },
+  "keywords": [
+    "cordova",
+    "facebook",
+    "ecosystem:cordova",
+    "cordova-android",
+    "cordova-ios",
+    "facebook-sdk",
+    "login",
+    "analytics",
+    "tracking"
+  ],
+  "license": "MIT"
+}
